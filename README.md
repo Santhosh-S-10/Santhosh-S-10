@@ -1,128 +1,131 @@
-<p align="center">
-  <img width="100%" alt="Santhosh S" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:8B5CF6,50:EC4899,100:F59E0B&amp;height=200&amp;section=header&amp;text=Santhosh%20S&amp;fontSize=54&amp;fontColor=ffffff&amp;fontAlignY=38" />
-</p>
-
-<h3 align="center">Full Stack and Software Developer</h3>
-
-<p align="center">
-  <img alt="Full Stack and Software Developer; Building with Java &amp; Spring Boot; 3rd Year CSE Student" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=900&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Full+Stack+and+Software+Developer;Building+with+Java+%26+Spring+Boot;3rd+Year+CSE+Student" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Santhosh-s-dev"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/santhoshs-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
-  <a href="mailto:santhoshsundara.s@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-  <a href="https://builder.aws.com/community/@santhoshs10"><img alt="AWS Builder" src="https://img.shields.io/badge/AWS%20Builder-FF9900?style=for-the-badge" /></a>
-</p>
-
-<h2 align="center">👨‍💻 Professional Summary</h2>
-
-<p align="center">
-  <strong>Full Stack and Software Developer</strong> with advanced <strong>Java</strong> skills, currently in the third year of B.E. Computer Science Engineering at Dhaanish Ahmed College of Engineering, Chennai. Skilled in building backend applications with <strong>Servlets</strong>, <strong>JDBC</strong>, <strong>Hibernate</strong> and <strong>Spring Boot</strong>, designing REST APIs, managing data in <strong>MySQL</strong> and developing user interfaces with <strong>React</strong>. Committed to writing clean, maintainable code and delivering practical software solutions.
-</p>
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<p align="center">
-  <img height="28" alt="Languages" src="https://img.shields.io/badge/Languages-EC4899?style=flat-square" />
-</p>
-
-<p align="center">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-00A3A3?style=for-the-badge" />
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" />
-</p>
-
-<p align="center">
-  <img height="28" alt="Backend &amp; Frameworks" src="https://img.shields.io/badge/Backend%20%26%20Frameworks-8B5CF6?style=flat-square" />
-</p>
-
-<p align="center">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" />
-  <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-FF6B35?style=for-the-badge" />
-  <img alt="JDBC" src="https://img.shields.io/badge/JDBC-007396?style=for-the-badge" />
-  <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" />
-</p>
-
-<p align="center">
-  <img height="28" alt="Frontend" src="https://img.shields.io/badge/Frontend-06B6D4?style=flat-square" />
-</p>
-
-<p align="center">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" />
-</p>
-
-<p align="center">
-  <img height="28" alt="Databases &amp; Tools" src="https://img.shields.io/badge/Databases%20%26%20Tools-F59E0B?style=flat-square" />
-</p>
-
-<p align="center">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
-</p>
-
-<h2 align="center">💼 Internship Experience</h2>
-
 <div align="center">
 
-| Role | Company | Duration |
-| :---: | :---: | :---: |
-| **Java Intern** | Wyntrix Innovations (OPC) Pvt. Ltd. | 21 June 2026 – 20 July 2026 |
-| **Java Intern** | DLK Software Solutions | December 2025 |
+<img width="100%" alt="Santhosh S banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:F59E0B&height=200&section=header&text=Santhosh%20S&fontSize=54&fontColor=ffffff&fontAlignY=38" />
+
+<h3>Full Stack and Software Developer</h3>
+
+<img alt="Typing animation: Full Stack and Software Developer; Building with Java and Spring Boot; 3rd Year CSE Student" src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=700&size=26&duration=3000&pause=1200&color=EC4899&center=true&vCenter=true&width=600&lines=Full+Stack+and+Software+Developer;Building+with+Java+%26+Spring+Boot;3rd+Year+CSE+Student" />
+
+<br />
+
+<a href="https://github.com/Santhosh-S-10"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/santhosh-sundara"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:santhoshsundara.s@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://builder.aws.com/community/@santhoshs10"><img alt="AWS Builder" src="https://img.shields.io/badge/AWS%20Builder-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" /></a>
 
 </div>
 
-<h2 align="center">📜 Certifications</h2>
+---
 
-<div align="center">
+## Professional Summary
 
-| Certification | Issued By |
-| :---: | :---: |
-| **Agentic AI Foundations Associate** | Oracle |
-| **Programming in Java (Elite)** | NPTEL |
-| **Advanced Java** | FITA Academy |
+Full Stack and Software Developer with advanced Java skills, currently in the third year of B.E. Computer Science Engineering at Dhaanish Ahmed College of Engineering, Chennai. I build backend applications with Servlets, JDBC, Hibernate and Spring Boot, design REST APIs, manage data in MySQL, and develop user interfaces with React. I focus on clean, maintainable code and practical software solutions.
 
-</div>
+**Currently:** building LearnVerse AI, an AI-powered learning platform, and preparing for software engineering roles.
 
-<h2 align="center">📂 Projects</h2>
+---
 
-<table align="center">
+## Tech Stack
+
+**Languages**
+
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-00A3A3?style=for-the-badge" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
+
+**Backend & Frameworks**
+
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+
+**Frontend**
+
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+
+**Databases & Tools**
+
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+---
+
+## Projects
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🧠 LearnVerse AI</h3>
-      <p align="center"><img alt="In development" src="https://img.shields.io/badge/In%20development-F59E0B?style=flat-square" /></p>
+      <h3>LearnVerse AI</h3>
+      <img alt="In development" src="https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square" />
       <p><strong>An AI-powered learning platform</strong></p>
       <ul>
         <li>Planned modules: AI tutor, notes and quiz generation, analytics, gamification and career guidance</li>
         <li>Architecture: Spring Boot backend, React frontend and a FastAPI microservice for retrieval-augmented generation (RAG)</li>
       </ul>
-      <p align="center"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" /> <img alt="RAG" src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square" /></p>
-      <!-- Add repo link: <p align="center"><a href="PASTE-REPO-URL">View Repository</a></p> -->
+      <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img alt="RAG" src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square" />
+      <!-- Add repo link: <p><a href="PASTE-REPO-URL">View Repository</a></p> -->
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">📚 Library Management System</h3>
-      <p align="center"><img alt="Completed" src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" /></p>
+      <h3>Library Management System</h3>
+      <img alt="Completed" src="https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square" />
       <p><strong>An academic project built in core Java</strong></p>
       <ul>
-        <li>Library management application written without a framework</li>
+        <li>Library management application built without a framework</li>
         <li>Data stored in MySQL</li>
       </ul>
-      <p align="center"><img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" /></p>
-      <!-- Add repo link: <p align="center"><a href="PASTE-REPO-URL">View Repository</a></p> -->
+      <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <!-- Add repo link: <p><a href="PASTE-REPO-URL">View Repository</a></p> -->
     </td>
   </tr>
 </table>
 
-<h2 align="center">🔥 GitHub Streak</h2>
+---
 
-<p align="center">
-  <img alt="GitHub streak: total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=Santhosh-s-dev&amp;theme=radical&amp;hide_border=true" />
-</p>
+## Experience
 
-<p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:8B5CF6,50:EC4899,100:F59E0B&amp;height=100&amp;section=footer" />
-</p>
+| Role | Company | Duration |
+| :--- | :--- | :--- |
+| Java Intern | Wyntrix Innovations (OPC) Pvt. Ltd. | June 2026 – July 2026 |
+| Java Intern | DLK Software Solutions | December 2025 |
+
+---
+
+## Certifications
+
+| Certification | Issued By |
+| :--- | :--- |
+| Agentic AI Foundations Associate | Oracle |
+| Programming in Java (Elite) | NPTEL |
+| Advanced Java | FITA Academy |
+
+---
+
+## Education
+
+**B.E. Computer Science Engineering**, Dhaanish Ahmed College of Engineering, Chennai (2024 – 2028)
+CGPA: 8.73 / 10
+
+---
+
+## Hackathons
+
+Participated in the H2S Solution Challenge, Smart India Hackathon (SIH), Agentic AI Hackathon (IIT Bhubaneswar), and the Accenture Innovation Challenge 2026.
+
+---
+
+## GitHub Streak
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Santhosh-S-10&theme=radical&hide_border=true" />
+
+<img width="100%" alt="Footer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:EC4899,100:F59E0B&height=100&section=footer" />
